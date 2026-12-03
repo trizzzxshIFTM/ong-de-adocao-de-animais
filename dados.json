@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "nome": "Pipoca",
+    "categoria": "Cachorro",
+    "idadeMeses": 8,
+    "vacinado": true,
+    "temperamento": ["brincalhão", "dócil"],
+    "abrigo": { "bairro": "Abadia", "cidade": "Uberaba" }
+  },
+  {
+    "id": 2,
+    "nome": "Luna",
+    "categoria": "Gato",
+    "idadeMeses": 14,
+    "vacinado": true,
+    "temperamento": ["calma", "carinhosa"],
+    "abrigo": { "bairro": "Mercês", "cidade": "Uberaba" }
+  },
+  {
+    "id": 3,
+    "nome": "Thor",
+    "categoria": "Cachorro",
+    "idadeMeses": 24,
+    "vacinado": true,
+    "temperamento": ["protetor", "ativo"],
+    "abrigo": { "bairro": "Santa Maria", "cidade": "Uberaba" }
+  },
+  {
+    "id": 4,
+    "nome": "Mingau",
+    "categoria": "Gato",
+    "idadeMeses": 5,
+    "vacinado": false,
+    "temperamento": ["curioso", "brincalhão"],
+    "abrigo": { "bairro": "Boa Vista", "cidade": "Uberaba" }
+  },
+  {
+    "id": 5,
+    "nome": "Amora",
+    "categoria": "Cachorro",
+    "idadeMeses": 12,
+    "vacinado": true,
+    "temperamento": ["sociável", "obediente"],
+    "abrigo": { "bairro": "São Benedito", "cidade": "Uberaba" }
+  },
+  {
+    "id": 6,
+    "nome": "Bolinha",
+    "categoria": "Coelho",
+    "idadeMeses": 6,
+    "vacinado": false,
+    "temperamento": ["tímido", "tranquilo"],
+    "abrigo": { "bairro": "Estados Unidos", "cidade": "Uberaba" }
+  },
+  {
+    "id": 7,
+    "nome": "Simba",
+    "categoria": "Gato",
+    "idadeMeses": 18,
+    "vacinado": true,
+    "temperamento": ["independente", "dócil"],
+    "abrigo": { "bairro": "Fabrício", "cidade": "Uberaba" }
+  },
+  {
+    "id": 8,
+    "nome": "Mel",
+    "categoria": "Cachorro",
+    "idadeMeses": 36,
+    "vacinado": true,
+    "temperamento": ["calma", "companheira"],
+    "abrigo": { "bairro": "Olinda", "cidade": "Uberaba" }
+  },
+  {
+    "id": 9,
+    "nome": "Nina",
+    "categoria": "Gato",
+    "idadeMeses": 9,
+    "vacinado": true,
+    "temperamento": ["carinhosa", "sociável"],
+    "abrigo": { "bairro": "Abadia", "cidade": "Uberaba" }
+  },
+  {
+    "id": 10,
+    "nome": "Bob",
+    "categoria": "Cachorro",
+    "idadeMeses": 4,
+    "vacinado": false,
+    "temperamento": ["energético", "brincalhão"],
+    "abrigo": { "bairro": "Amoroso Costa", "cidade": "Uberaba" }
+  },
+  {
+    "id": 11,
+    "nome": "Floco",
+    "categoria": "Coelho",
+    "idadeMeses": 10,
+    "vacinado": true,
+    "temperamento": ["manso", "curioso"],
+    "abrigo": { "bairro": "Mercês", "cidade": "Uberaba" }
+  },
+  {
+    "id": 12,
+    "nome": "Cacau",
+    "categoria": "Cachorro",
+    "idadeMeses": 20,
+    "vacinado": true,
+    "temperamento": ["leal", "alegre"],
+    "abrigo": { "bairro": "Universitário", "cidade": "Uberaba" }
+  }
+]
