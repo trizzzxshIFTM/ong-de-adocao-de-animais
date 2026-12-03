@@ -39,7 +39,9 @@
     <h1>Patinhas do Cerrado</h1>
     <nav aria-label="Navegação principal">
       <ul>
-        <li><a href="#destaques" aria-current="page">Para Adoção</a></li>
+        <li><a href="index.html" aria-current="page">Início</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="#destaques">Para Adoção</a></li>
         <li><a href="#tabela-porte">Portes e Cuidados</a></li>
         <li><a href="sobre.html">Sobre a ONG e Requisitos</a></li>
         <li><a href="#contato">Adotar / Contato</a></li>
@@ -50,7 +52,7 @@
   <div class="layout-principal">
     <main id="conteudo">
       <section id="destaques" aria-labelledby="titulo-destaques">
-        <h2 id="titulo-destaques">Animais em Destaque para Adoção de Animais em Uberaba</h2>
+        <h2 id="titulo-destaques">Animais em Destaque para Adoção em Uberaba</h2>
 
         <article>
           <h3>Pipoca (Cão sem raça definida)</h3>
@@ -144,6 +146,7 @@
         <li>Janelas de apartamentos devem possuir redes de proteção.</li>
         <li>A adoção é um compromisso para toda a vida do animal.</li>
       </ul>
+      <p><a href="catalogo.html">Ver catálogo completo com filtros e favoritos</a></p>
       <p><a href="sobre.html">Conheça a ONG de adoção responsável e veja o passo a passo completo</a></p>
     </aside>
   </div>
@@ -154,5 +157,28 @@
     </address>
     <p><small>&copy; 2026 · Projeto da disciplina Linguagem de Script para Web</small></p>
   </footer>
+
+  <script>
+    const linksMenu = document.querySelectorAll('header nav a');
+
+    function atualizarMenuAtivo() {
+      const hashAtual = window.location.hash;
+      linksMenu.forEach((link) => link.removeAttribute('aria-current'));
+
+      const linkCorrespondente = [...linksMenu].find(
+        (link) => hashAtual && link.getAttribute('href') === hashAtual
+      );
+
+      if (linkCorrespondente) {
+        linkCorrespondente.setAttribute('aria-current', 'page');
+      } else {
+        const linkInicio = document.querySelector('header nav a[href="index.html"]');
+        if (linkInicio) linkInicio.setAttribute('aria-current', 'page');
+      }
+    }
+
+    window.addEventListener('hashchange', atualizarMenuAtivo);
+    atualizarMenuAtivo();
+  </script>
 </body>
 </html>
