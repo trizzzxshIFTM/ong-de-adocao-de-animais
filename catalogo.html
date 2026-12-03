@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de Animais | Patinhas do Cerrado</title>
+  <meta name="description" content="Filtre, ordene e favorite animais disponíveis para adoção na Patinhas do Cerrado em Uberaba.">
+  <link rel="canonical" href="https://trizzzxshiftm.github.io/ong-de-adocao-de-animais/catalogo.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Catálogo de Animais | Patinhas do Cerrado">
+  <meta property="og:description" content="Filtre, ordene e favorite animais disponíveis para adoção na Patinhas do Cerrado em Uberaba.">
+  <meta property="og:image" content="https://trizzzxshiftm.github.io/ong-de-adocao-de-animais/img/og-capa.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://trizzzxshiftm.github.io/ong-de-adocao-de-animais/catalogo.html">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="catalogo.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header>
+    <h1>Patinhas do Cerrado</h1>
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+        <li><a href="index.html#destaques">Para Adoção</a></li>
+        <li><a href="sobre.html">Sobre a ONG e Requisitos</a></li>
+        <li><a href="index.html#contato">Adotar / Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="layout-principal">
+    <main id="conteudo">
+      <section aria-labelledby="titulo-catalogo">
+        <h2 id="titulo-catalogo">Catálogo de Animais para Adoção</h2>
+
+        <form id="filtros" class="barra-filtros">
+          <label>
+            Buscar:
+            <input type="search" name="busca" placeholder="Nome, temperamento ou bairro...">
+          </label>
+
+          <label>
+            Categoria:
+            <select name="categoria" id="select-categoria">
+              <option value="">Todas</option>
+            </select>
+          </label>
+
+          <label>
+            Ordenar por:
+            <select name="ordem">
+              <option value="nome">Nome (A–Z)</option>
+              <option value="idade-asc">Menor idade</option>
+              <option value="idade-desc">Maior idade</option>
+            </select>
+          </label>
+
+          <label class="check">
+            <input type="checkbox" name="soVacinados">
+            Apenas vacinados
+          </label>
+        </form>
+
+        <p id="resumo" class="resumo" aria-live="polite">Carregando catálogo...</p>
+        <p id="mensagem-estado" class="estado" hidden></p>
+        <ul id="lista" class="grade"></ul>
+
+        <template id="tpl-item">
+          <li class="cartao">
+            <div class="cartao-topo">
+              <h3 class="nome"></h3>
+              <span class="badge-categoria"></span>
+            </div>
+            <p class="detalhes"></p>
+            <p class="temperamento"></p>
+            <p class="local"></p>
+            <button type="button" class="btn-fav" aria-pressed="false">☆ Favoritar</button>
+          </li>
+        </template>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <address>
+      Contato da ONG: <a href="mailto:anabeatriz.faria@estudante.iftm.edu.br">anabeatriz.faria@estudante.iftm.edu.br</a> — Uberaba, MG
+    </address>
+    <p><small>&copy; 2026 · Projeto da disciplina Linguagem de Script para Web</small></p>
+  </footer>
+
+  <script src="catalogo.js"></script>
+</body>
+</html>
